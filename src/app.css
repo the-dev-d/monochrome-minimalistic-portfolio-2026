@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+@theme {
+	--font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+	--font-sans: 'DM Sans', system-ui, sans-serif;
+	--font-graffiti: 'Permanent Marker', cursive;
+}
+
+*, *::before, *::after {
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	font-family: var(--font-mono);
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	overflow-x: hidden;
+}
+
+/* ── Selection inherits theme ── */
+::selection {
+	background: var(--fg);
+	color: var(--bg);
+}
+
+/* ── Theme tokens ── */
+.app {
+	transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+.app.light {
+	--bg: #fafafa;
+	--fg: #0a0a0a;
+	--muted: #767676;
+	--border: rgba(10, 10, 10, 0.1);
+}
+
+.app.dark {
+	--bg: #0d0d0d;
+	--fg: #ededed;
+	--muted: #5e5e5e;
+	--border: rgba(237, 237, 237, 0.08);
+}
+
+.app.flashlight {
+	--bg: #000000;
+	--fg: #ededed;
+	--muted: #5e5e5e;
+	--border: rgba(237, 237, 237, 0.08);
+	cursor: none;
+}
+
+/* ── Flashlight overlay ── */
+.fl-overlay {
+	position: fixed;
+	inset: 0;
+	background: #000;
+	pointer-events: none;
+	z-index: 100;
+	mask-image: radial-gradient(
+		circle 190px at var(--mx) var(--my),
+		transparent 0%,
+		transparent 30%,
+		rgba(0, 0, 0, 0.88) 62%,
+		#000 100%
+	);
+	-webkit-mask-image: radial-gradient(
+		circle 190px at var(--mx) var(--my),
+		transparent 0%,
+		transparent 30%,
+		rgba(0, 0, 0, 0.88) 62%,
+		#000 100%
+	);
+}
+
+/* ── Cursor dot for flashlight ── */
+.cursor-dot {
+	position: fixed;
+	width: 5px;
+	height: 5px;
+	background: #fff;
+	border-radius: 50%;
+	transform: translate(-50%, -50%);
+	pointer-events: none;
+	z-index: 200;
+	box-shadow: 0 0 14px 5px rgba(255, 255, 255, 0.45);
+}
+
+/* ── Cursor blink ── */
+@keyframes blink {
+	0%, 100% { opacity: 1; }
+	50%       { opacity: 0; }
+}
+
+.blink { animation: blink 1s step-end infinite; }
+
+/* ── Scroll indicator line ── */
+@keyframes scroll-drop {
+	0%   { transform: scaleY(0); transform-origin: top; }
+	50%  { transform: scaleY(1); transform-origin: top; }
+	50.01% { transform: scaleY(1); transform-origin: bottom; }
+	100% { transform: scaleY(0); transform-origin: bottom; }
+}
+
+.scroll-line {
+	animation: scroll-drop 2s ease-in-out infinite;
+}

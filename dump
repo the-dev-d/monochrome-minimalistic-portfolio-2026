@@ -1,0 +1,213 @@
+const odyssey = [
+        {
+            title: "Windows Migration",
+            subtitle: "The Beginning",
+            icon: <History size={20} />,
+            narrative: [
+                "Windows is a good OS which is a go-to for most users in a reasonably speced system, but for users who want max performance, full privacy or extreme customisability it is not.",
+                "My first machine was my dad’s old laptop. Running Windows on that device felt like the system was constantly taking its last breath. Booting took ages, and running more than one application felt like asking for a miracle.",
+                "At some point, you stop asking 'How do I fix this?' and start asking 'Is there a better way?' That curiosity led to my first breakout into the world of Linux."
+            ],
+            target: ["General Consumers", "Gamers", "Enterprise Users"]
+        },
+        {
+            title: "Ubuntu",
+            subtitle: "The Gateway",
+            icon: <Monitor size={20} />,
+            narrative: [
+                "The international hub of Linux. Ubuntu introduced me to two things that changed everything: long-term stability and the power of the terminal.",
+                "At first, the terminal looks intimidating. But once you realize you can manage almost everything from a few commands, it becomes the most powerful tool on your system.",
+                "This is where Linux stopped feeling like an experiment and started feeling like a daily driver."
+            ],
+            target: ["Linux Beginners", "Devs", "Open Source Enthusiasts"]
+        },
+        {
+            title: "Kubuntu & Mint",
+            subtitle: "Discovering UI",
+            icon: <Layers size={20} />,
+            narrative: [
+                "Kubuntu introduced KDE Plasma—the playground of Linux customization where every widget can be tuned.",
+                "Linux Mint focused on simplicity and familiarity, providing a bridge for those transitioning from Windows.",
+                "This stage revealed that Linux isn’t just functional—it can also be beautiful and highly personalized."
+            ],
+            target: ["Windows Switchers", "UI Aficionados", "Desktop Productives"]
+        },
+        {
+            title: "Pop!_OS",
+            subtitle: "Power Users",
+            icon: <Cpu size={20} />,
+            narrative: [
+                "Built by System76, Pop!_OS takes a practical approach: make Linux developer-friendly and GPU-ready out of the box.",
+                "Handling NVIDIA drivers and CUDA environments seamlessly, it became my base for deep learning experiments.",
+                "Instead of fighting drivers, I focused on the work itself."
+            ],
+            target: ["Developers", "ML Enthusiasts", "GPU Users"]
+        },
+        {
+            title: "Manjaro & Fedora",
+            subtitle: "The Edge",
+            icon: <HardDrive size={20} />,
+            narrative: [
+                "Manjaro delivered the power of Arch with the AUR—cutting edge software in an approachable package.",
+                "Fedora, backed by Red Hat, represents the enterprise innovation pipeline. Technologies that later appear in enterprise systems start their journey in Fedora.",
+                "Together, they represent the balance between bleeding-edge innovation and enterprise-grade stability."
+            ],
+            target: ["Advanced Users", "Upstream Devs", "IT Professionals"]
+        },
+        {
+            title: "Security Distros",
+            subtitle: "Cybersecurity",
+            icon: <Terminal size={20} />,
+            narrative: [
+                "Kali Linux and Parrot OS aren't just OSes—they are full security toolkits for pentesting, forensics, and auditing.",
+                "This stage represented a major shift in perspective.",
+                "Instead of simply using systems, the goal became understanding how they are built, how they break, and how they can be secured."
+            ],
+            target: ["Ethical Hackers", "Pentest Students", "Security Researchers"]
+        },
+        {
+            title: "NixOS",
+            subtitle: "System as Code",
+            icon: <Code2 size={20} />,
+            narrative: [
+                "NixOS flips the idea of manual configuration upside down. Instead of Tweaking configs over time, you define the entire system configuration as code.",
+                "Your entire environment becomes reproducible, version controlled, and instantly deployable on any machine. It is essentially Infrastructure as Code for personal development environments.",
+                "I left it because although somethings just plain works there, some things are a pain to get working and as a developer I need things working that's why I switched and I see a future were nixos solves these issues."
+            ],
+            target: ["DevOps Engineers", "System Architects", "Automation Fans"]
+        },
+        {
+            title: "Kali Purple",
+            subtitle: "Current System",
+            badge: "LAPTOP",
+            icon: <ShieldCheck size={20} />,
+            narrative: [
+                "Traditionally Kali is associated with offense, but Kali Purple represents a shift toward defensive security operations—threat monitoring, analytics, and incident response.",
+                "It brings the simplicity of a Debian system which just works with most things when someone says 'works on Linux' and security stuffs that's why I picked that.",
+                "This represents my current hybrid mindset: combining development, infrastructure thinking, and security awareness into a single working environment."
+            ],
+            target: ["Security Analysts", "Blue-Teamers", "Cyber Defense"]
+        },
+        {
+            title: "Bazzite",
+            subtitle: "Desktop System",
+            badge: "DESKTOP",
+            icon: <Monitor size={20} />,
+            narrative: [
+                "Bazzite is an immutable Linux distribution optimized for desktop use and gaming.",
+                "It provides a rock-solid, reliable experience out of the box without sacrificing performance.",
+                "It serves as my primary desktop pick."
+            ],
+            target: ["Desktop Users", "Gamers", "Linux Enthusiasts"]
+        }
+    ];
+
+
+
+
+
+
+const people: Person[] = [
+    {
+        name: 'Shelvin Sunil Philip',
+        role: 'Tech Peer',
+        image: shelvinImg,
+        link: 'http://linkedin.com/in/shelvin-sunil-philip-18b668253/'
+    },
+    {
+        name: 'Abhijith Suresh',
+        role: 'Tech Peer',
+        image: abhijithImg,
+        link: 'https://www.linkedin.com/in/abhijith-suresh-793b05243/'
+    },
+    {
+        name: 'Joyce Mathews',
+        role: 'Tech Peer',
+        image: joyceImg,
+        link: 'https://www.linkedin.com/in/joyce-mathews-0b8394247/'
+    },
+    {
+        name: 'Kavya Nair',
+        role: 'Tech Peer',
+        image: kavyaImg,
+        link: 'https://www.linkedin.com/in/kavya-nair-8219a822b/'
+    },
+    {
+        name: 'Vaishnav Mohan',
+        role: 'Tech Peer',
+        image: vaishnavImg,
+        link: 'https://www.linkedin.com/in/vaishnav-mohan-bb8453318/'
+    },
+    {
+        name: 'Sreekesh K Prabhu',
+        role: 'Tech Peer',
+        image: sreekeshImg,
+        link: 'https://www.linkedin.com/in/sreekesh-k-prabhu-7b835124a/'
+    }
+];
+
+
+const steps = [
+    {
+        degree: 'MCA (Master of Computer Applications)',
+        institution: 'Rajagiri College of Social Sciences',
+        year: '2023–2025',
+        details: 'Completed with an average grade of A. Gained deep expertise in full-stack development, DevOps, and applied AI solutions.',
+    },
+    {
+        degree: 'BCA (Bachelor of Computer Applications)',
+        institution: 'BPC College, Piravom',
+        year: '2020–2023',
+        details: 'Graduated with a CCPA of 9.13. Built strong foundations in software development, database systems, and algorithmic thinking.',
+    },
+    {
+        degree: 'Higher Secondary',
+        institution: 'M.K.M H.S.S, Piravom',
+        year: '2018–2020',
+        details: 'Specialization in Computer Science with a score of 92%. Developed core logical and programming skills.',
+    },
+    {
+        degree: 'High School',
+        institution: 'M.K.M H.S.S, Piravom',
+        year: '2018',
+        details: 'Graduated with 96%, consistently ranking at the top of class and actively involved in tech-related competitions.',
+    },
+];
+const roles: Role[] = [
+    {
+        id: 'mission_04',
+        title: 'Jr. Software Engineer',
+        company: 'Gieom Labs',
+        duration: 'Apr 2025 – Present',
+        tech: ['Python', 'Angular', 'Vue.js', 'GenAI'],
+        description: 'Working on frontend features and AI-driven integrations across web platforms. Developed UI components and GenAI tools for enterprise-grade dashboards.',
+        status: 'active'
+    },
+    {
+        id: 'mission_03',
+        title: 'Frontend Developer Intern',
+        company: 'Gieom Labs',
+        duration: '16 Months',
+        tech: ['Vue.js', 'Docker'],
+        description: 'Built modular UI components, maintained scalable frontend architecture, and contributed to containerized deployments using Docker.',
+        status: 'completed'
+    },
+    {
+        id: 'mission_02',
+        title: 'Full-Stack Developer Intern',
+        company: 'Globis',
+        duration: '7 Months',
+        tech: ['Express.js', 'Angular', 'Linux'],
+        description: 'Developed end-to-end web features including APIs, admin dashboards, and responsive UI. Worked on Linux-based environments and implemented backend routes and auth.',
+        status: 'completed'
+    },
+    {
+        id: 'mission_01',
+        title: 'Backend Developer Intern',
+        company: 'Tensaw Technologies Pvt Ltd',
+        duration: '6 Months',
+        tech: ['Spring Boot', 'Linux'],
+        description: 'Focused on designing and optimizing backend services, implementing RESTful APIs and working in a Linux-based development setup.',
+        status: 'completed'
+    }
+];

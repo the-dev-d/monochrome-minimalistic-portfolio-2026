@@ -1,0 +1,61 @@
+{
+  "hero": {
+    "prompt": {
+      "formal": "whoami",
+      "casual": "id --user the-dev-d"
+    },
+    "name": {
+      "formal": ["Dhaivath", "Lal"],
+      "casual": ["the-dev-d"]
+    },
+    "roles": {
+      "formal": [
+        "full-stack developer",
+        "linux enthusiast",
+        "ui/ux enthusiast",
+        "problem solver"
+      ],
+      "casual": [
+        "ship it or skip it",
+        "debug wizard",
+        "coffee → code",
+        "making stuff work"
+      ]
+    },
+    "description": {
+      "formal": [
+        "I build purposeful things for the web —",
+        "clean code, thoughtful architecture,",
+        "and interfaces that feel right."
+      ],
+      "casual": [
+        "yeah, i make stuff for the web —",
+        "mostly clean, always opinionated,",
+        "ships when i'm happy with it."
+      ]
+    },
+    "cta": {
+      "primary": {
+        "formal": "view_work()",
+        "casual": "see_my_stuff()"
+      },
+      "secondary": {
+        "formal": "get in touch",
+        "casual": "hit me up"
+      }
+    },
+    "photoLabel": {
+      "formal": "dhaivath.lal",
+      "casual": "~/the-dev-d"
+    },
+    "photoAlt": {
+      "formal": "Dhaivath Lal",
+      "casual": "the-dev-d"
+    },
+    "sectionLabel": "// 01 — intro"
+  },
+  "stats": {
+    "formal": [["4+", "yrs exp"], ["28+", "projects"], ["∞", "curiosity"]],
+    "casual": [["4+", "yrs deep"], ["28+", "shipped"], ["∞", "curiosity"]]
+  }
+}
